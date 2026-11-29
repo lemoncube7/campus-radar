@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.6.9-dev.4",
-    "versionCode":  108,
+    "versionName":  "0.6.9-dev.5",
+    "versionCode":  109,
     "channel":  "development",
-    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.9-dev.4/campus-radar-0.6.9-dev.4.apk",
-    "sha256":  "60ee6339bf3580963c5cd654a4c5f7b72cacf913c140ca139586e1f441fdd9c0",
-    "notes":  "세션 유지 시간 탐색 화면에서 가장 긴 재사용 기록과 현재 탐색 목표를 먼저 볼 수 있어요."
+    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.9-dev.5/campus-radar-0.6.9-dev.5.apk",
+    "sha256":  "2c34013b0a4867c88db65a5895c1a2bc8360a0b54adc454e5793dacf4d0c0532",
+    "notes":  "세션 탐색이 활성화된 동안 일반 자동 수집과 다른 자동 작업이 학교에 접속하지 않도록 했어요. 목표 유휴 시간 전에 자동 요청이 들어오는 일을 막아요."
 }
