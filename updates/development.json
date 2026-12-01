@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.6.9-dev.6",
-    "versionCode":  110,
+    "versionName":  "0.6.11-dev.1",
+    "versionCode":  113,
     "channel":  "development",
-    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.9-dev.6/campus-radar-0.6.9-dev.6.apk",
-    "sha256":  "feb7efc7680a2752ee2090301537c2ed4e6fb4f510df0702791b0d3b75ce0e19",
-    "notes":  "세션 탐색 중 앱 실행·복귀로 학교에 자동 접속하지 않도록 수정했습니다."
+    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.11-dev.1/campus-radar-0.6.11-dev.1.apk",
+    "sha256":  "beddea0e96edd4d02f52cb1e2290b633bfa2e16a3175646eac4b45af55e10d64",
+    "notes":  "세션 탐색에서 세션 만료를 확인하면 재연결 대기 없이 바로 다시 로그인해 수집을 이어갑니다."
 }
