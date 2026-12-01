@@ -1,8 +1,8 @@
 {
-    "channel":  "stable",
-    "notes":  "오늘 화면 상단에서 업데이트 확인. 새 버전이 감지되면 화면 위쪽에 버전과 채널이 표시되고, 누르면 업데이트 화면이 열려요.",
-    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.9/campus-radar.apk",
-    "versionName":  "0.6.9",
-    "versionCode":  107,
-    "sha256":  "1c2270a65141bf619687d6ff73064a447e40c5ae78d6c0c4b33614a45717c08e"
+    "channel": "stable",
+    "notes": "홈 화면 주간 시간표 위젯을 크게 늘려도 글자가 세로로 늘어나지 않아요. 개발자 모드의 세션 탐색이 더 정확해지고, 탐색 중에도 확인 시점마다 수집해요.",
+    "apkUrl": "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.10/campus-radar.apk",
+    "versionName": "0.6.10",
+    "versionCode": 112,
+    "sha256": "07c37bd8f690c6ff1cd8df71b781c4927937f8bc37e03c4d99629be91e8f046b"
 }
