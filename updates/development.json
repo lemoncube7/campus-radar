@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.6.11-dev.1",
-    "versionCode":  113,
+    "versionName":  "0.6.11-dev.2",
+    "versionCode":  114,
     "channel":  "development",
-    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.11-dev.1/campus-radar-0.6.11-dev.1.apk",
-    "sha256":  "beddea0e96edd4d02f52cb1e2290b633bfa2e16a3175646eac4b45af55e10d64",
-    "notes":  "세션 탐색에서 세션 만료를 확인하면 재연결 대기 없이 바로 다시 로그인해 수집을 이어갑니다."
+    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.11-dev.2/campus-radar-0.6.11-dev.2.apk",
+    "sha256":  "bcc086e02cbb6c204516593e130e3c63b623d9651f5979b62cd6ebddb4f4f663",
+    "notes":  "세션 탐색의 하루 확인 한도가 하루 중간에 바닥나 탐색과 수집이 함께 멈추던 문제를 고쳤습니다."
 }
