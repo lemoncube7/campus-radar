@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.6.11-dev.3",
-    "versionCode":  115,
+    "versionName":  "0.6.11-dev.4",
+    "versionCode":  116,
     "channel":  "development",
-    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.11-dev.3/campus-radar-0.6.11-dev.3.apk",
-    "sha256":  "3f09ab76e5bf3cb68279ab491f6382cfc0f26d4679215d44c96a7b3284a839bc",
-    "notes":  "세션 탐색은 전용 관측으로 범위를 좁히고, 같은 유휴 조건에서 인증 종료가 반복되는지 새 세션으로 세 번 더 확인합니다."
+    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.11-dev.4/campus-radar-0.6.11-dev.4.apk",
+    "sha256":  "49813f1f043f0e3430b421c712846ad1386c5efe20c381eee6d2643e3f630e0f",
+    "notes":  "공지 AI 분석에서 일부 날짜의 요일이 시간표와 달라도 일치하는 수업을 보존하고, AI 오류 신고에 실패한 공지 정보 포함을 기본 ON 및 업데이트 후 기존 실패 공지 재보고를 추가했습니다."
 }
