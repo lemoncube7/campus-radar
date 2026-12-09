@@ -1,8 +1,8 @@
 {
-    "channel": "stable",
-    "notes": "홈 화면 주간 시간표 위젯을 크게 늘려도 글자가 세로로 늘어나지 않아요. 개발자 모드의 세션 탐색이 더 정확해지고, 탐색 중에도 확인 시점마다 수집해요.",
-    "apkUrl": "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.10/campus-radar.apk",
-    "versionName": "0.6.10",
-    "versionCode": 112,
-    "sha256": "07c37bd8f690c6ff1cd8df71b781c4927937f8bc37e03c4d99629be91e8f046b"
+    "versionCode":  117,
+    "versionName":  "0.6.11",
+    "channel":  "stable",
+    "sha256":  "a88bbdd63008678a5d3b81cab47401fecb06411c78521d18def6fe7f50a72a75",
+    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.11/campus-radar.apk",
+    "notes":  "공지 상세 진입 시 분석 결과 대신 본문을 먼저 표시하고, 시간표 자동 수집 백오프·강의계획서 전체 읽기 누락·공지 AI 오류 리포트를 개선했습니다."
 }
