@@ -1,8 +1,8 @@
 {
-    "versionCode":  117,
-    "versionName":  "0.6.11",
-    "channel":  "stable",
-    "sha256":  "a88bbdd63008678a5d3b81cab47401fecb06411c78521d18def6fe7f50a72a75",
-    "apkUrl":  "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.11/campus-radar.apk",
-    "notes":  "공지 상세 진입 시 분석 결과 대신 본문을 먼저 표시하고, 시간표 자동 수집 백오프·강의계획서 전체 읽기 누락·공지 AI 오류 리포트를 개선했습니다."
+    "versionCode": 118,
+    "versionName": "0.6.12",
+    "channel": "stable",
+    "sha256": "835837b82c229a4618c5b22e216f3e458c41fa89a239720fb9ced9ffadb94c3d",
+    "apkUrl": "https://github.com/lemoncube7/campus-radar/releases/download/v0.6.12/campus-radar.apk",
+    "notes": "시간표·오늘 수업 카드에 종강 처리 버튼을 추가하고, 시간표 종료일이 지나면 수업 알림과 위젯이 멈추도록 했습니다."
 }
